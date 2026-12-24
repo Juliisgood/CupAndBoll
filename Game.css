@@ -1,3 +1,12 @@
+.Hide{
+    background-color: wheat;
+    z-index: 999;
+    height: calc(100vh - 20px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .game{
     height: calc(100vh - 20px);
     display: flex;
@@ -5,6 +14,41 @@
     align-items: center;
     gap: 20px;
     flex-direction: column;
+    /* background-color: red; */
+}
+
+.board{
+    display: flex;
+
+}
+
+#boll1{
+    position: relative;
+    left: -50%;
+    bottom: -10;
+    z-index: -1;
+}
+
+#boll2{
+    position: relative;
+    left: -50%;
+    bottom: -10;
+    z-index: -1;
+}
+
+#cup-a:active{
+    transition: 250ms;
+    transform: translateY(-200px);
+}
+
+#cup-b:active{
+    transition: 250ms;
+    transform: translateY(-200px);
+}
+
+#cup-c:active{
+    transition: 250ms;
+    transform: translateY(-200px);
 }
 
 .game button{
