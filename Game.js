@@ -11,6 +11,11 @@ function StartGame() {
     const cup2 = document.getElementById('cup-b')
     const cup3 = document.getElementById('cup-c')
 
+    const intro = document.getElementById('intro')
+
+    const winner = document.getElementById('winner')
+    const fail = document.getElementById('fail')
+
 
     const randomNumber = Math.random() * 10
 
@@ -29,46 +34,62 @@ function StartGame() {
         console.log(randomNumber + " " + 'card3')
     }
 
-    if (randomNumber <= 3) {
-        cup1.addEventListener('click', (event) => {
-            console.log('Your ware right sir')
-        })
+
+    intro.innerHTML = 'Choose the cup to see the result'
+
+
+    cup1.addEventListener('click', (event) => {
+        Animation()
+
+        setTimeout(() => {
+            if (randomNumber <= 3) {
+                console.log('Your ware right sir')
+            } else {
+                console.log('you are wrong sir')
+            }
+        }, 3000);
+
+    })
+
+    cup2.addEventListener('click', (event) => {
+        Animation()
+
+        setTimeout(() => {
+            if (randomNumber <= 6 && randomNumber > 3) {
+                console.log('Your ware right sir')
+            } else {
+                console.log('you are wrong sir')
+            }
+        }, 3000);
+
+
+    })
+
+    cup3.addEventListener('click', (event) => {
+        Animation()
+
+        setTimeout(() => {
+            if (randomNumber > 6) {
+                console.log('Your ware right sir')
+            } else {
+                console.log('you are wrong sir')
+            }
+        }, 3000);
+
+    })
+
+
+    function Animation() {
+        if (randomNumber <= 3) {
+            cup1.classList.add('animate')
+        } else if (randomNumber <= 6 && randomNumber > 3) {
+            cup2.classList.add('animate')
+        } else {
+            cup3.classList.add('animate')
+        }
     }
 
 
-    if (randomNumber > 3) {
-        cup1.addEventListener('click', (event) => {
-            console.log('you are wrong sir')
-        })
-    }
-
-
-    if (randomNumber <= 6) {
-        cup2.addEventListener('click', (event) => {
-            console.log('Your ware right sir')
-        })
-    }
-
-
-    if (randomNumber > 6) {
-        cup2.addEventListener('click', (event) => {
-            console.log('you are wrong sir')
-        })
-    }
-
-
-    if (randomNumber > 6) {
-        cup3.addEventListener('click', (event) => {
-            console.log('Your ware right sir')
-        })
-    }
-
-
-    if (randomNumber < 6) {
-        cup3.addEventListener('click', (event) => {
-            console.log('you are wrong sir')
-        })
-    }
 
 }
 
