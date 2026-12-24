@@ -1,0 +1,1 @@
+const Imga = document.getElementById('cup-a')
