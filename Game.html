@@ -2,15 +2,19 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <meta charset="UTF-8"> -->
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
     <title>3 Cup and 1 Ball</title>
     <link rel="stylesheet" href="Game.css">
 </head>
 
 <body>
-    <div class="Hide">
-        <h2>Suffling the ball, please wait</h2>
+    <div id="loading" >
+        <h2>Shuffling..., please wait</h2>
+    </div>
+    <div id="winner">
+        <h2>You won</h2>
+        <button>Restart</button>
     </div>
     <div class="game">
         <div class="board">
@@ -30,7 +34,7 @@
             </div>
             
         </div>
-        <button>Spin tha cup</button>
+        <button onclick="StartGame()">Shuffle</button>
     </div>
 
 

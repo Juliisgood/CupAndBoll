@@ -1,13 +1,29 @@
-.Hide{
+#loading {
     background-color: wheat;
     z-index: 999;
     height: calc(100vh - 20px);
-    display: flex;
+    /* display: flex; */
     justify-content: center;
     align-items: center;
+    display: none;
 }
 
-.game{
+#winner {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 20px);
+    color: green;
+    display: none;
+}
+
+#winner button {
+    background-color: rgb(98, 70, 255);
+    padding: 10px;
+    color: white;
+}
+
+.game {
     height: calc(100vh - 20px);
     display: flex;
     justify-content: center;
@@ -17,41 +33,51 @@
     /* background-color: red; */
 }
 
-.board{
+.board {
     display: flex;
 
 }
 
-#boll1{
+#boll1 {
     position: relative;
     left: -50%;
     bottom: -10;
     z-index: -1;
+    visibility: hidden;
 }
 
-#boll2{
+#boll2 {
     position: relative;
     left: -50%;
     bottom: -10;
     z-index: -1;
+    visibility: hidden;
 }
 
-#cup-a:active{
+#boll3 {
+    position: relative;
+    left: -50%;
+    bottom: -10;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#cup-a:active {
     transition: 250ms;
     transform: translateY(-200px);
 }
 
-#cup-b:active{
+#cup-b:active {
     transition: 250ms;
     transform: translateY(-200px);
 }
 
-#cup-c:active{
+#cup-c:active {
     transition: 250ms;
     transform: translateY(-200px);
 }
 
-.game button{
+.game button {
     background-color: green;
     padding: 10px;
     color: white;
