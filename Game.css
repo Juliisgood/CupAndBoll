@@ -1,10 +1,16 @@
 #fail {
-    background-color: wheat;
-    z-index: 999;
-    height: calc(100vh - 20px);
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    height: calc(100vh - 20px);
+    color: rgb(128, 0, 90);
     display: none;
+}
+
+#fail button{
+    background-color: rgb(255, 70, 95);
+    padding: 10px;
+    color: white;
 }
 
 #winner {
@@ -29,7 +35,7 @@
     align-items: center;
     gap: 20px;
     flex-direction: column;
-    /* background-color: red; */
+    
 }
 
 .board {
@@ -61,20 +67,7 @@
     visibility: hidden;
 }
 
-/* #cup-a:active {
-    transition: 250ms;
-    transform: translateY(-200px);
-}
 
-#cup-b:active {
-    transition: 250ms;
-    transform: translateY(-200px);
-}
-
-#cup-c:active {
-    transition: 250ms;
-    transform: translateY(-200px);
-} */
 
 .animate{
     animation: bounce 1.5s ease-in-out 0s  alternate forwards;

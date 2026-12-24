@@ -44,10 +44,12 @@ function StartGame() {
         setTimeout(() => {
             if (randomNumber <= 3) {
                 console.log('Your ware right sir')
+                winner.style.display = 'flex'
             } else {
                 console.log('you are wrong sir')
+                fail.style.display = 'flex'
             }
-        }, 3000);
+        }, 1800);
 
     })
 
@@ -57,10 +59,12 @@ function StartGame() {
         setTimeout(() => {
             if (randomNumber <= 6 && randomNumber > 3) {
                 console.log('Your ware right sir')
+                 winner.style.display = 'flex'
             } else {
                 console.log('you are wrong sir')
+                fail.style.display = 'flex'
             }
-        }, 3000);
+        }, 1800);
 
 
     })
@@ -71,10 +75,12 @@ function StartGame() {
         setTimeout(() => {
             if (randomNumber > 6) {
                 console.log('Your ware right sir')
+                 winner.style.display = 'flex'
             } else {
                 console.log('you are wrong sir')
+                fail.style.display = 'flex'
             }
-        }, 3000);
+        }, 1800);
 
     })
 
