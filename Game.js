@@ -7,6 +7,11 @@ function StartGame() {
     const bol2 = document.getElementById('boll2')
     const bol3 = document.getElementById('boll3')
 
+    const cup1 = document.getElementById('cup-a')
+    const cup2 = document.getElementById('cup-b')
+    const cup3 = document.getElementById('cup-c')
+
+
     const randomNumber = Math.random() * 10
 
     if (randomNumber <= 3) {
@@ -17,14 +22,54 @@ function StartGame() {
     } else if (randomNumber <= 6) {
         bol2.style.visibility = 'visible'
         console.log(randomNumber + " " + 'card2')
-        
+
 
     } else {
         bol3.style.visibility = 'visible'
         console.log(randomNumber + " " + 'card3')
     }
 
-    
+    if (randomNumber <= 3) {
+        cup1.addEventListener('click', (event) => {
+            console.log('Your ware right sir')
+        })
+    }
+
+
+    if (randomNumber > 3) {
+        cup1.addEventListener('click', (event) => {
+            console.log('you are wrong sir')
+        })
+    }
+
+
+    if (randomNumber <= 6) {
+        cup2.addEventListener('click', (event) => {
+            console.log('Your ware right sir')
+        })
+    }
+
+
+    if (randomNumber > 6) {
+        cup2.addEventListener('click', (event) => {
+            console.log('you are wrong sir')
+        })
+    }
+
+
+    if (randomNumber > 6) {
+        cup3.addEventListener('click', (event) => {
+            console.log('Your ware right sir')
+        })
+    }
+
+
+    if (randomNumber < 6) {
+        cup3.addEventListener('click', (event) => {
+            console.log('you are wrong sir')
+        })
+    }
+
 }
 
 
