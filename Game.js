@@ -3,6 +3,8 @@
 
 function StartGame() {
 
+    const btn = document.getElementById('btn')
+
     const bol1 = document.getElementById('boll1')
     const bol2 = document.getElementById('boll2')
     const bol3 = document.getElementById('boll3')
@@ -36,6 +38,7 @@ function StartGame() {
 
 
     intro.innerHTML = 'Choose the cup to see the result'
+    btn.style.display = 'none'
 
 
     cup1.addEventListener('click', (event) => {

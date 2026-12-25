@@ -28,6 +28,7 @@
     color: white;
 }
 
+
 .game {
     height: calc(100vh - 20px);
     display: flex;
